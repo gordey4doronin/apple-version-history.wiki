@@ -4,3 +4,4 @@ Welcome to the apple-version-history wiki!
 * Bullet 2 from gordey4doronin
 * Bullet 3 from gordey4doronin
 * Bullet 4 from gordey4doronin when wiki is disabled
+* Bullet 5 from gordey4doronin when wiki is disabled
