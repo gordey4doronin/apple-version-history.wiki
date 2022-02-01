@@ -8,3 +8,4 @@ Welcome to the apple-version-history wiki!
 * Bullet 6 when wiki is disabled
 * Bullet 7 from gordey4test when wiki is disabled
 * Bullet 8 from gordey4test when wiki is disabled
+* Bullet 9
