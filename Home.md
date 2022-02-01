@@ -1,1 +1,5 @@
 Welcome to the apple-version-history wiki!
+
+* Bullet 1 from gordey4doronin
+* Bullet 2 from gordey4doronin
+* Bullet 3 from gordey4doronin
